@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>nginx-proxy-manager-dashboard</Name>
+  <Repository>ghcr.io/joshmans/nginx-proxy-manager-dashboard:latest</Repository>
+  <Registry>https://github.com/joshmans/nginx-proxy-manager-dashboard/pkgs/container/nginx-proxy-manager-dashboard</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/joshmans/nginx-proxy-manager-dashboard/issues</Support>
+  <Project>https://github.com/joshmans/nginx-proxy-manager-dashboard</Project>
+  <Overview>NPM Dashboard is Nginx Proxy Manager with an optional built-in traffic dashboard, kept in step with the upstream project. It behaves exactly like the official image until you switch on Traffic Statistics under Settings: then it reads the access logs NPM already writes and shows requests, status codes, bandwidth, client countries and per-host statistics on the dashboard, kept in NPM's own database or sent to InfluxDB 2.x for Grafana. It is off by default. The dashboard code is shipped in the image either way, so if you want upstream's smallest footprint use the official Nginx Proxy Manager app instead. This is an independent fork and is not affiliated with the Nginx Proxy Manager project. Back up your data before switching from the official image: the added database tables are created on first start and going back is untested. To reach it from the internet, forward your router's ports 80 and 443 to the HTTP and HTTPS ports below.</Overview>
+  <Category>Network:Proxy Network:Web Tools:</Category>
+  <WebUI>http://[IP]:[PORT:81]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/joshmans/unraid-tools/main/nginx-proxy-manager-dashboard.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/joshmans/unraid-tools/main/icons/nginx-proxy-manager.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI" Target="81" Default="8181" Mode="tcp" Description="Admin web interface." Type="Port" Display="always" Required="true" Mask="false">8181</Config>
+  <Config Name="HTTP Port" Target="80" Default="1880" Mode="tcp" Description="Incoming HTTP. Forward your router's port 80 to this." Type="Port" Display="always" Required="true" Mask="false">1880</Config>
+  <Config Name="HTTPS Port" Target="443" Default="18443" Mode="tcp" Description="Incoming HTTPS. Forward your router's port 443 to this." Type="Port" Display="always" Required="true" Mask="false">18443</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/nginx-proxy-manager-dashboard/data" Mode="rw" Description="Database, proxy host configs, access logs and GeoIP data." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/nginx-proxy-manager-dashboard/data</Config>
+  <Config Name="Certificates" Target="/etc/letsencrypt" Default="/mnt/user/appdata/nginx-proxy-manager-dashboard/letsencrypt" Mode="rw" Description="Let's Encrypt certificates." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/nginx-proxy-manager-dashboard/letsencrypt</Config>
+  <Config Name="Database" Target="DB_SQLITE_FILE" Default="/data/database.sqlite" Mode="" Description="Keeps the built-in SQLite database inside the Data path." Type="Variable" Display="advanced" Required="false" Mask="false">/data/database.sqlite</Config>
+</Container>
