@@ -1,0 +1,17 @@
+<Plugin>
+  <Name>Intel GPU Pro</Name>
+  <Overview>Live readings for Intel GPUs, both Arc cards and the graphics built into a CPU: how busy each engine is (Render/3D, Video, VideoEnhance, Blitter, Compute), clock, temperature, fan, power and the PCIe link, with a Dashboard tile. Shows which Docker container is using the GPU, with its load per engine and its GPU memory. A Docker helper lists your Plex, Jellyfin, Emby, Tdarr, Frigate, Immich and similar containers, says what to switch on inside each, and adds /dev/dri to its template in one click (with a backup and an Undo). Includes intel_gpu_top, so no separate plugin is needed, and can load the Intel driver and make /dev/dri usable by containers at boot. Works with the i915 and xe drivers.</Overview>
+  <PluginURL>https://raw.githubusercontent.com/joshmans/unraid-intel-gpu-pro/main/intel-gpu-pro.plg</PluginURL>
+  <PluginAuthor>shwa87</PluginAuthor>
+  <Icon>https://raw.githubusercontent.com/joshmans/unraid-intel-gpu-pro/main/source/usr/local/emhttp/plugins/intel-gpu-pro/images/intel-gpu-pro.png</Icon>
+
+  <!-- Optional entries -->
+  <Support>https://github.com/joshmans/unraid-intel-gpu-pro/issues</Support>
+  <Project>https://github.com/joshmans/unraid-intel-gpu-pro</Project>
+
+  <!-- Valid category entries can be generated from the Application Categorizer plugin available in Apps -->
+  <Category>Tools:Utilities</Category>
+  <!-- Minimum and maximum Unraid version.  If the plugin file has min or max attributes these entries will be ignored-->
+  <MinVer>7.2</MinVer>
+
+</Plugin>
