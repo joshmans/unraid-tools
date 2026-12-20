@@ -1,0 +1,17 @@
+<Plugin>
+  <Name>Kernel Modules</Name>
+  <Overview>Load optional kernel drivers at boot, and load or unload them while the server runs, from a page under Utilities instead of editing /boot/config/go. Search every module that ships with your Unraid kernel, add the ones you want, tick Load at boot and give each one optional parameters. A typical use is the EDAC drivers (sb_edac, skx_edac, amd64_edac and others) that expose per-DIMM ECC error counters; others are IPMI, CPU temperature and Super I/O sensor drivers. Unloading is never forced: a module that is in use, not loaded or built into the kernel is refused with a message. Names and parameters are checked against a strict character set before anything runs. The saved list lives on the flash drive and survives reboots and updates. It runs nothing in the background and makes no network connections.</Overview>
+  <PluginURL>https://raw.githubusercontent.com/joshmans/unraid-kernel-modules/main/kernelmods.plg</PluginURL>
+  <PluginAuthor>shwa87</PluginAuthor>
+  <Icon>https://raw.githubusercontent.com/joshmans/unraid-kernel-modules/main/icon/kernelmods.png</Icon>
+
+  <!-- Optional entries -->
+  <Support>https://github.com/joshmans/unraid-kernel-modules/issues</Support>
+  <Project>https://github.com/joshmans/unraid-kernel-modules</Project>
+
+  <!-- Valid category entries can be generated from the Application Categorizer plugin available in Apps -->
+  <Category>Tools:System</Category>
+  <!-- Minimum and maximum Unraid version.  If the plugin file has min or max attributes these entries will be ignored-->
+  <MinVer>6.12</MinVer>
+
+</Plugin>
