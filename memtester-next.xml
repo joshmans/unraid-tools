@@ -1,0 +1,17 @@
+<Plugin>
+  <Name>Live Memory Tester Next</Name>
+  <Overview>Test your server's RAM without rebooting, using memtester. Choose how much memory and how many loops, watch the output live, and get a notification when it finishes; the footer shows while a test is running. It cannot test all of your memory, because the running system is using some of it, so it does not replace a full MemTest86 run. A maintained fork of desertwitch's Live Memory Tester, whose support ended on 30.11.2026.</Overview>
+  <PluginURL>https://raw.githubusercontent.com/joshmans/unraid-memtester-next/main/memtester-next.plg</PluginURL>
+  <PluginAuthor>shwa87</PluginAuthor>
+  <Icon>https://raw.githubusercontent.com/joshmans/unraid-tools/main/icons/memtester-next.png</Icon>
+
+  <!-- Optional entries -->
+  <Support>https://github.com/joshmans/unraid-memtester-next/issues</Support>
+  <Project>https://github.com/joshmans/unraid-memtester-next</Project>
+
+  <!-- Valid category entries can be generated from the Application Categorizer plugin available in Apps -->
+  <Category>Tools:Utilities Tools:System</Category>
+  <!-- Minimum and maximum Unraid version.  If the plugin file has min or max attributes these entries will be ignored-->
+  <MinVer>6.12.0</MinVer>
+
+</Plugin>
