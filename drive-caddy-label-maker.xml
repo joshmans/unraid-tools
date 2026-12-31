@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>drive-caddy-label-maker</Name>
+  <Repository>ghcr.io/joshmans/homelablabelmaker:latest</Repository>
+  <Registry>https://github.com/joshmans/homelab-images/pkgs/container/homelablabelmaker</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/joshmans/homelab-images/issues</Support>
+  <Project>https://github.com/joshmans/homelab-images</Project>
+  <Overview>Make and print labels for HP, Dell, Supermicro and Lenovo server drive caddies. A rebuild on a current base image of the homelab caddy label maker by /u/tollsjo, packaged by DavidSpek (CC BY-SA 4.0), with a new layout and more vendors and sizes. Label sizes for the newer generations are approximate: test print before doing a batch.</Overview>
+  <Category>Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:80]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/joshmans/unraid-tools/main/drive-caddy-label-maker.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/joshmans/unraid-tools/main/icons/drive-label-maker.png</Icon>
+  <ExtraParams>--security-opt no-new-privileges:true</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI" Target="80" Default="8188" Mode="tcp" Description="Web page." Type="Port" Display="always" Required="true" Mask="false">8188</Config>
+</Container>
