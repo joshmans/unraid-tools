@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>speedflux-logger</Name>
+  <Repository>ghcr.io/joshmans/speedflux:latest</Repository>
+  <Registry>https://github.com/joshmans/homelab-images/pkgs/container/speedflux</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/joshmans/homelab-images/issues</Support>
+  <Project>https://github.com/joshmans/homelab-images</Project>
+  <Overview>Runs Ookla speed tests and pings on a schedule and writes the results to InfluxDB (1.x, or 2.x through its 1.x compatibility API). A small replacement for breadlysm SpeedFlux that keeps the same measurements, fields and tags, so existing Grafana dashboards keep working. InfluxDB is installed separately. The Ookla speedtest CLI is downloaded from Ookla on first start; using it accepts Ookla's licence and privacy terms.</Overview>
+  <Category>Tools:Utilities Network:Other</Category>
+  <WebUI/>
+  <TemplateURL>https://raw.githubusercontent.com/joshmans/unraid-tools/main/speedflux-logger.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/joshmans/unraid-tools/main/icons/speedflux.png</Icon>
+  <ExtraParams>--security-opt no-new-privileges:true --restart=unless-stopped</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="InfluxDB Address" Target="INFLUX_DB_ADDRESS" Default="" Mode="" Description="Host name or IP of InfluxDB." Type="Variable" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="InfluxDB Port" Target="INFLUX_DB_PORT" Default="8086" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">8086</Config>
+  <Config Name="InfluxDB User" Target="INFLUX_DB_USER" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="InfluxDB Password" Target="INFLUX_DB_PASSWORD" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="InfluxDB Database" Target="INFLUX_DB_DATABASE" Default="speedtest" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">speedtest</Config>
+  <Config Name="Speed test interval" Target="SPEEDTEST_INTERVAL" Default="150" Mode="" Description="Minutes between speed tests." Type="Variable" Display="always" Required="false" Mask="false">150</Config>
+  <Config Name="Ping interval" Target="PING_INTERVAL" Default="60" Mode="" Description="Seconds between pings. 0 turns pings off." Type="Variable" Display="always" Required="false" Mask="false">60</Config>
+  <Config Name="Ping targets" Target="PING_TARGETS" Default="1.1.1.1,8.8.8.8" Mode="" Description="Comma separated hosts." Type="Variable" Display="always" Required="false" Mask="false">1.1.1.1,8.8.8.8</Config>
+  <Config Name="InfluxDB tags" Target="INFLUX_DB_TAGS" Default="isp, external_ip, server_id, server_name, server_location, speedtest_url" Mode="" Description="Tags added to speed test results." Type="Variable" Display="always" Required="false" Mask="false">isp, external_ip, server_id, server_name, server_location, speedtest_url</Config>
+  <Config Name="Server ID" Target="SPEEDTEST_SERVER_ID" Default="" Mode="" Description="Use one Ookla server. Empty picks automatically." Type="Variable" Display="advanced" Required="false" Mask="false"></Config>
+  <Config Name="Log level" Target="LOG_TYPE" Default="info" Mode="" Description="info or debug." Type="Variable" Display="advanced" Required="false" Mask="false">info</Config>
+</Container>

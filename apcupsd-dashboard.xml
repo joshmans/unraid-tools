@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>apcupsd-dashboard</Name>
+  <Repository>ghcr.io/joshmans/apcupsd-cgi:latest</Repository>
+  <Registry>https://github.com/joshmans/homelab-images/pkgs/container/apcupsd-cgi</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/joshmans/homelab-images/issues</Support>
+  <Project>https://github.com/joshmans/homelab-images</Project>
+  <Overview>Web status page for one or more UPSes monitored by apcupsd, on this server or others: a dashboard you can configure (values shown, warnings, theme, °F or °C) plus the classic apcupsd pages. It does not talk to the UPS itself; point it at running apcupsd network servers, such as the Unraid APC UPS daemon (port 3551). Settings files appear in the config folder on first start.</Overview>
+  <Category>Tools:Utilities Network:Management</Category>
+  <WebUI>http://[IP]:[PORT:80]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/joshmans/unraid-tools/main/apcupsd-dashboard.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/joshmans/unraid-tools/main/icons/apc.png</Icon>
+  <ExtraParams>--security-opt no-new-privileges:true</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI" Target="80" Default="3552" Mode="tcp" Description="Web page." Type="Port" Display="always" Required="true" Mask="false">3552</Config>
+  <Config Name="UPS hosts" Target="UPSHOSTS" Default="" Mode="" Description="Space separated host:port of each apcupsd server, e.g. 192.168.1.10:3551" Type="Variable" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="UPS names" Target="UPSNAMES" Default="UPS-1" Mode="" Description="Space separated names, in the same order as the hosts." Type="Variable" Display="always" Required="true" Mask="false">UPS-1</Config>
+  <Config Name="Config" Target="/config" Default="/mnt/user/appdata/apcupsd-dashboard" Mode="rw" Description="settings.json, custom.css and the classic page files." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/apcupsd-dashboard</Config>
+</Container>
