@@ -9,6 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/joshmans/homelab-images/issues</Support>
   <Project>https://github.com/joshmans/homelab-images</Project>
+  <ReadMe>https://github.com/joshmans/homelab-images/blob/main/apcupsd-cgi/README.md</ReadMe>
   <Overview>Web status page for one or more UPSes monitored by apcupsd, on this server or others: a dashboard you can configure (values shown, warnings, theme, °F or °C) plus the classic apcupsd pages. It does not talk to the UPS itself; point it at running apcupsd network servers, such as the Unraid APC UPS daemon (port 3551). Settings files appear in the config folder on first start.</Overview>
   <Category>Tools:Utilities Network:Management</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>

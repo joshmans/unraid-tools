@@ -9,6 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/joshmans/homelab-images/issues</Support>
   <Project>https://github.com/joshmans/homelab-images</Project>
+  <ReadMe>https://github.com/joshmans/homelab-images/blob/main/labelmaker/README.md</ReadMe>
   <Overview>Make and print labels for HP, Dell, Supermicro and Lenovo server drive caddies. A rebuild on a current base image of the homelab caddy label maker by /u/tollsjo, packaged by DavidSpek (CC BY-SA 4.0), with a new layout and more vendors and sizes. Label sizes for the newer generations are approximate: test print before doing a batch.</Overview>
   <Category>Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>

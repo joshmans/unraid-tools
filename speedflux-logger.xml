@@ -9,6 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/joshmans/homelab-images/issues</Support>
   <Project>https://github.com/joshmans/homelab-images</Project>
+  <ReadMe>https://github.com/joshmans/homelab-images/blob/main/speedflux/README.md</ReadMe>
   <Overview>Runs Ookla speed tests and pings on a schedule and writes the results to InfluxDB (1.x, or 2.x through its 1.x compatibility API). A small replacement for breadlysm SpeedFlux that keeps the same measurements, fields and tags, so existing Grafana dashboards keep working. InfluxDB is installed separately. The Ookla speedtest CLI is downloaded from Ookla on first start; using it accepts Ookla's licence and privacy terms.</Overview>
   <Category>Tools:Utilities Network:Other</Category>
   <WebUI/>
